@@ -1,0 +1,62 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - link "Travel The World" [ref=e5] [cursor=pointer]:
+      - /url: index.php
+    - link "home" [ref=e6] [cursor=pointer]:
+      - /url: home
+  - generic [ref=e7]:
+    - heading "Flights from Boston to London:" [level=3] [ref=e8]
+    - table [ref=e9]:
+      - rowgroup [ref=e10]:
+        - 'row "Choose Flight # Airline Departs: Boston Arrives: London Price" [ref=e11]':
+          - cell "Choose" [ref=e12]
+          - 'cell "Flight #" [ref=e13]'
+          - cell "Airline" [ref=e14]
+          - 'cell "Departs: Boston" [ref=e15]'
+          - 'cell "Arrives: London" [ref=e16]'
+          - cell "Price" [ref=e17]
+      - rowgroup [ref=e18]:
+        - row "Choose This Flight 43 Virgin America 1:43 AM 9:45 PM $472.56" [ref=e19]:
+          - cell "Choose This Flight" [ref=e20]:
+            - button "Choose This Flight" [ref=e21] [cursor=pointer]
+          - cell "43" [ref=e22]
+          - cell "Virgin America" [ref=e23]
+          - cell "1:43 AM" [ref=e24]
+          - cell "9:45 PM" [ref=e25]
+          - cell "$472.56" [ref=e26]
+        - row "Choose This Flight 234 United Airlines 7:43 AM 10:45 PM $432.98" [ref=e27]:
+          - cell "Choose This Flight" [ref=e28]:
+            - button "Choose This Flight" [ref=e29] [cursor=pointer]
+          - cell "234" [ref=e30]
+          - cell "United Airlines" [ref=e31]
+          - cell "7:43 AM" [ref=e32]
+          - cell "10:45 PM" [ref=e33]
+          - cell "$432.98" [ref=e34]
+        - row "Choose This Flight 9696 Aer Lingus 5:27 AM 8:22 PM $200.98" [ref=e35]:
+          - cell "Choose This Flight" [ref=e36]:
+            - button "Choose This Flight" [ref=e37] [cursor=pointer]
+          - cell "9696" [ref=e38]
+          - cell "Aer Lingus" [ref=e39]
+          - cell "5:27 AM" [ref=e40]
+          - cell "8:22 PM" [ref=e41]
+          - cell "$200.98" [ref=e42]
+        - row "Choose This Flight 12 Virgin America 11:23 AM 1:45 PM $765.32" [ref=e43]:
+          - cell "Choose This Flight" [ref=e44]:
+            - button "Choose This Flight" [ref=e45] [cursor=pointer]
+          - cell "12" [ref=e46]
+          - cell "Virgin America" [ref=e47]
+          - cell "11:23 AM" [ref=e48]
+          - cell "1:45 PM" [ref=e49]
+          - cell "$765.32" [ref=e50]
+        - row "Choose This Flight 4346 Lufthansa 1:45 AM 8:34 PM $233.98" [ref=e51]:
+          - cell "Choose This Flight" [ref=e52]:
+            - button "Choose This Flight" [ref=e53] [cursor=pointer]
+          - cell "4346" [ref=e54]
+          - cell "Lufthansa" [ref=e55]
+          - cell "1:45 AM" [ref=e56]
+          - cell "8:34 PM" [ref=e57]
+          - cell "$233.98" [ref=e58]
+```

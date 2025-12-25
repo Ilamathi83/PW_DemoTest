@@ -1,0 +1,2 @@
+Flight Prices: []
+Total Number of Available Flights: 0

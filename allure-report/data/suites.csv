@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","23722","Select Departure and Destination Cities","chromium","2025-12-17","passed","2025-12-17","","flightbooking.spec.ts","",""
+"","19368","Navigate to Flight Booking Page","chromium","2025-12-17","passed","2025-12-17","","flightbooking.spec.ts","",""
+"","25737","Extract Flight Prices and Count Available Flights","chromium","2025-12-17","passed","2025-12-17","","flightbooking.spec.ts","",""
+"","30854","Book Flight with Lowest Fare","chromium","2025-12-17","broken","2025-12-17","","flightbooking.spec.ts","",""
+"","11136","Determine Flight with Lowest Fare","chromium","2025-12-17","failed","2025-12-17","","flightbooking.spec.ts","",""
+"","33192","Click on Find Flights Button","chromium","2025-12-17","failed","2025-12-17","","flightbooking.spec.ts","",""
